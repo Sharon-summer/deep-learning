@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+20news-bydate/
+*.pth
+*.model
+.DS_Store
